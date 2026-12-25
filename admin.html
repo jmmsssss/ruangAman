@@ -1,0 +1,536 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Balas Curhat — RuangAman</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'plum-hero': '#260C30',
+        'on-plum-hero': '#FFF7FC',
+        'plum-surface': '#361542',
+        'on-plum-surface': '#F9D8FF',
+        'warm-cream': '#FAF5EB',
+        'on-warm-cream': '#211925',
+        'soft-lavender': '#F3EBF7',
+        'on-soft-lavender': '#211925',
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'warning': '#8C4A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#810081',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E1F9C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#72537B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7D0FF',
+        'light-on-secondary-container': '#41264B',
+        'light-tertiary': '#49424A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFF7FC',
+        'light-on-background': '#211925',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E4D5E7',
+        'light-surface-bright': '#FFF7FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF5EB',
+        'light-surface-container': '#F8E9FB',
+        'light-surface-container-high': '#F3E3F5',
+        'light-surface-container-highest': '#EDDEEF',
+        'light-on-surface': '#211925',
+        'light-on-surface-variant': '#52424F',
+        'light-outline': '#857180',
+        'light-outline-variant': '#D7C0D0',
+        'dark-primary': '#FFABF3',
+        'dark-on-primary': '#5B005B',
+        'dark-primary-container': '#9E1F9C',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#DFBAE8',
+        'dark-on-secondary': '#41264B',
+        'dark-secondary-container': '#5B3E65',
+        'dark-on-secondary-container': '#F9D8FF',
+        'dark-tertiary': '#CEC3CD',
+        'dark-on-tertiary': '#352E36',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#18101C',
+        'dark-on-background': '#EDDEEF',
+        'dark-surface': '#18101C',
+        'dark-surface-dim': '#18101C',
+        'dark-surface-bright': '#3F3643',
+        'dark-surface-container-lowest': '#130B17',
+        'dark-surface-container-low': '#211925',
+        'dark-surface-container': '#251D29',
+        'dark-surface-container-high': '#302734',
+        'dark-surface-container-highest': '#3B323F',
+        'dark-on-surface': '#EDDEEF',
+        'dark-on-surface-variant': '#D7C0D0',
+        'dark-outline': '#9F8B9A',
+        'dark-outline-variant': '#52424F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"STIX Two Text"', 'sans-serif'],
+        'headline': ['"STIX Two Text"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<style>[hidden]{display:none!important}</style>
+</head>
+<body data-page="admin" class="bg-warm-cream text-on-warm-cream font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- ADMIN TOP NAVIGATION -->
+    <header class="bg-plum-hero text-on-plum-hero border-b border-on-plum-surface/15">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <a href="index.html" class="flex items-center gap-gutter-sm text-on-plum-hero focus-visible:outline focus-visible:outline-2 focus-visible:outline-on-plum-hero rounded-md">
+            <span class="material-symbols-outlined text-headline-sm text-dark-primary" aria-hidden="true">nights_stay</span>
+            <span class="font-headline text-headline-sm tracking-tight" data-design-text-token="headline-sm">RuangAman</span>
+          </a>
+          <span class="rounded-full bg-plum-surface border border-on-plum-surface/30 px-3 py-1 font-label text-label-sm text-on-plum-surface" data-design-text-token="label-sm">
+            Admin &amp; Konselor
+          </span>
+        </div>
+
+        <nav aria-label="Navigasi admin" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#kotak-masuk" class="font-label text-label-lg text-on-plum-hero border-b-2 border-dark-primary pb-1" data-design-text-token="label-lg">Kotak Masuk Curhat</a>
+          <a href="forum.html" class="font-label text-label-lg text-on-plum-surface hover:text-on-plum-hero transition-colors duration-state-change" data-design-text-token="label-lg">Lihat Forum Publik</a>
+          <a href="index.html" class="font-label text-label-lg text-on-plum-surface hover:text-on-plum-hero transition-colors duration-state-change" data-design-text-token="label-lg">Beranda Web</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm rounded-full bg-plum-surface px-gutter-md py-2 border border-on-plum-surface/25">
+          <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">support_agent</span>
+          <span class="font-label text-label-sm text-on-plum-hero" data-design-text-token="label-sm">Konselor Maya</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- SUMMARY METRICS STRIP -->
+    <section class="bg-soft-lavender border-b border-light-outline-variant py-gutter-lg">
+      <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+        <div class="rounded-lg bg-light-surface border border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Menunggu Balasan Admin</span>
+            <span id="pendingCount" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">3</span>
+          </div>
+          <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">mark_chat_unread</span>
+        </div>
+
+        <div class="rounded-lg bg-light-surface border border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Prioritas Perlu Perhatian</span>
+            <span class="font-headline text-headline-md text-light-error tabular-nums" data-design-text-token="headline-md">1</span>
+          </div>
+          <span class="material-symbols-outlined text-headline-md text-light-error" aria-hidden="true">priority_high</span>
+        </div>
+
+        <div class="rounded-lg bg-light-surface border border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Dibalas Hari Ini</span>
+            <span id="repliedCount" class="font-headline text-headline-md text-success tabular-nums" data-design-text-token="headline-md">14</span>
+          </div>
+          <span class="material-symbols-outlined text-headline-md text-success" aria-hidden="true">task_alt</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN SPLIT-PANE INBOX WORKSPACE -->
+    <main id="kotak-masuk" class="max-w-[1200px] w-full mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start flex-1">
+
+      <!-- LEFT PANE: INCOMING CURHAT LIST (5 cols) -->
+      <section aria-label="Daftar curhat masuk" class="lg:col-span-5 flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <label class="relative flex items-center">
+            <span class="sr-only">Cari curhat masuk</span>
+            <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-title-lg">search</span>
+            <input type="search" oninput="filterInboxSearch(this.value)" placeholder="Cari nama samaran atau isi curhat..." class="w-full rounded-full border border-light-outline-variant bg-light-surface pl-11 pr-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-secondary-container">
+          </label>
+
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter status balasan">
+            <button type="button" onclick="filterInboxStatus(&#39;all&#39;, this)" class="status-chip rounded-full bg-light-primary-container px-3.5 py-1.5 font-label text-label-sm text-light-on-primary-container" aria-pressed="true">Semua</button>
+            <button type="button" onclick="filterInboxStatus(&#39;pending&#39;, this)" class="status-chip rounded-full border border-light-outline-variant bg-light-surface px-3.5 py-1.5 font-label text-label-sm text-light-on-surface-variant hover:bg-soft-lavender" aria-pressed="false">Belum dibalas</button>
+            <button type="button" onclick="filterInboxStatus(&#39;urgent&#39;, this)" class="status-chip rounded-full border border-light-outline-variant bg-light-surface px-3.5 py-1.5 font-label text-label-sm text-light-on-surface-variant hover:bg-soft-lavender" aria-pressed="false">Prioritas</button>
+            <button type="button" onclick="filterInboxStatus(&#39;replied&#39;, this)" class="status-chip rounded-full border border-light-outline-variant bg-light-surface px-3.5 py-1.5 font-label text-label-sm text-light-on-surface-variant hover:bg-soft-lavender" aria-pressed="false">Sudah dibalas</button>
+          </div>
+        </div>
+
+        <div id="inboxList" class="flex flex-col gap-gutter-sm">
+          <!-- Item 1 (Selected by default) -->
+          <button type="button" onclick="selectThread(&#39;thread-1&#39;, this)" data-status="pending" data-urgent="true" class="inbox-item text-left rounded-xl border-2 border-light-primary bg-light-surface p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Bintang-Redup-02</span>
+              <span class="rounded-full bg-light-error-container px-2.5 py-0.5 font-label text-label-sm text-light-on-error-container" data-design-text-token="label-sm">Prioritas</span>
+            </div>
+            <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Takut masuk sekolah besok karena diancam di chat</p>
+            <div class="flex items-center justify-between gap-gutter-sm pt-1">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sekolah &amp; SMA · Takut</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">12 mnt lalu</span>
+            </div>
+          </button>
+
+          <!-- Item 2 -->
+          <button type="button" onclick="selectThread(&#39;thread-2&#39;, this)" data-status="pending" data-urgent="false" class="inbox-item text-left rounded-xl border border-light-outline-variant bg-light-surface p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change hover:bg-soft-lavender/50">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Langit-Sore-21</span>
+              <span class="rounded-full bg-soft-lavender px-2.5 py-0.5 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Belum dibalas</span>
+            </div>
+            <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tas sekolahku sering disembunyikan saat jam olahraga</p>
+            <div class="flex items-center justify-between gap-gutter-sm pt-1">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sekolah &amp; SMA · Lelah</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">45 mnt lalu</span>
+            </div>
+          </button>
+
+          <!-- Item 3 -->
+          <button type="button" onclick="selectThread(&#39;thread-3&#39;, this)" data-status="pending" data-urgent="false" class="inbox-item text-left rounded-xl border border-light-outline-variant bg-light-surface p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change hover:bg-soft-lavender/50">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Awan-Biru-09</span>
+              <span class="rounded-full bg-soft-lavender px-2.5 py-0.5 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Belum dibalas</span>
+            </div>
+            <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Stiker WhatsApp pakai mukaku disebar di grup jurusan</p>
+            <div class="flex items-center justify-between gap-gutter-sm pt-1">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cyberbullying · Cemas</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 jam lalu</span>
+            </div>
+          </button>
+
+          <!-- Item 4 -->
+          <button type="button" onclick="selectThread(&#39;thread-4&#39;, this)" data-status="replied" data-urgent="false" class="inbox-item text-left rounded-xl border border-light-outline-variant bg-light-surface p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change hover:bg-soft-lavender/50">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Senja-Kampus-17</span>
+              <span class="rounded-full bg-success px-2.5 py-0.5 font-label text-label-sm text-on-success" data-design-text-token="label-sm">Sudah dibalas</span>
+            </div>
+            <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dipaksa ikut kumpul malam panitia padahal lagi sakit</p>
+            <div class="flex items-center justify-between gap-gutter-sm pt-1">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Kampus &amp; Ospek · Tertekan</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1 hari lalu</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- RIGHT PANE: SELECTED CURHAT DETAIL + ADMIN REPLY COMPOSER (7 cols) -->
+      <section aria-label="Detail dan balasan admin" class="lg:col-span-7 rounded-xl border border-light-outline-variant bg-light-surface p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+
+        <!-- Story Header -->
+        <header class="flex flex-wrap items-start justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span id="detailAuthor" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Bintang-Redup-02</span>
+              <span id="detailTime" class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">· 12 menit lalu</span>
+            </div>
+            <h1 id="detailTitle" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Takut masuk sekolah besok karena diancam di chat
+            </h1>
+            <div class="flex flex-wrap items-center gap-gutter-xs pt-1">
+              <span id="detailCategory" class="rounded-full bg-warm-cream px-3 py-1 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Sekolah &amp; SMA</span>
+              <span id="detailMood" class="rounded-full bg-soft-lavender px-3 py-1 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Perasaan: Takut</span>
+              <span id="detailStatusBadge" class="rounded-full bg-light-error-container px-3 py-1 font-label text-label-sm text-light-on-error-container" data-design-text-token="label-sm">Prioritas</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="toggleHideStory(this)" class="inline-flex items-center gap-1 rounded-full border border-light-outline-variant bg-light-surface px-3 py-1.5 font-label text-label-sm text-light-on-surface-variant hover:bg-soft-lavender">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">visibility_off</span>
+              <span data-design-text-token="label-sm">Sembunyikan</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Full Story Body -->
+        <div class="rounded-md bg-warm-cream p-gutter-lg border border-light-outline-variant">
+          <p id="detailBody" class="font-body text-body-lg text-light-on-surface text-pretty leading-relaxed" data-design-text-token="body-lg">
+            Malam ini ada kakak kelas yang nge-DM aku dan ngancem mau nyamperin ke kelas besok istirahat gara-gara aku nggak sengaja nabrak dia di koridor tadi siang. Aku udah minta maaf berkali-kali tapi dia tetap marah. Aku takut banget buat berangkat sekolah besok, belum berani cerita ke orang tua karena takut mereka malah kepikiran.
+          </p>
+        </div>
+
+        <!-- Existing Replies Thread -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Riwayat Balasan</h2>
+          <div id="threadReplies" class="flex flex-col gap-gutter-sm">
+            <p id="emptyReplyNotice" class="font-body text-body-md text-light-on-surface-variant italic" data-design-text-token="body-md">
+              Belum ada balasan admin pada curhatan ini. Jadilah yang pertama merespons dengan hangat.
+            </p>
+          </div>
+        </div>
+
+        <!-- Admin Reply Composer -->
+        <form onsubmit="sendAdminReply(event)" class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Tulis Balasan Admin / Konselor</span>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant mr-1" data-design-text-token="label-sm">Template cepat:</span>
+              <button type="button" onclick="insertTemplate(&#39;validasi&#39;)" class="rounded-full bg-soft-lavender px-3 py-1 font-label text-label-sm text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change">Validasi perasaan</button>
+              <button type="button" onclick="insertTemplate(&#39;bukti&#39;)" class="rounded-full bg-soft-lavender px-3 py-1 font-label text-label-sm text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change">Saran simpan bukti</button>
+              <button type="button" onclick="insertTemplate(&#39;darurat&#39;)" class="rounded-full bg-soft-lavender px-3 py-1 font-label text-label-sm text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change">Arahkan ke BK &amp; 119</button>
+            </div>
+          </div>
+
+          <textarea id="adminReplyInput" rows="4" required placeholder="Tulis balasan yang empatik, menenangkan, dan memberi langkah aman bagi pengirim curhat..." class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-secondary-container"></textarea>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input id="officialBadgeCheck" type="checkbox" checked class="h-4 w-4 rounded border-light-outline text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tampilkan lencana “Balasan Resmi Konselor”</span>
+            </label>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary-container px-gutter-lg py-3 text-light-on-primary-container font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+              <span data-design-text-token="label-lg">Kirim balasan admin</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+            </button>
+          </div>
+        </form>
+
+      </section>
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-plum-hero text-on-plum-hero border-t border-on-plum-surface/15 py-gutter-lg mt-auto">
+      <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">nights_stay</span>
+          <span class="font-headline text-title-lg text-on-plum-hero" data-design-text-token="title-lg">RuangAman — Panel Admin</span>
+        </div>
+        <span class="font-body text-body-md text-on-plum-surface" data-design-text-token="body-md">
+          Jaga kerahasiaan data dan balas setiap curhatan dengan empati.
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const threads = {
+      'thread-1': {
+        author: 'Bintang-Redup-02',
+        time: '· 12 menit lalu',
+        title: 'Takut masuk sekolah besok karena diancam di chat',
+        category: 'Sekolah & SMA',
+        mood: 'Perasaan: Takut',
+        status: 'Prioritas',
+        body: 'Malam ini ada kakak kelas yang nge-DM aku dan ngancem mau nyamperin ke kelas besok istirahat gara-gara aku nggak sengaja nabrak dia di koridor tadi siang. Aku udah minta maaf berkali-kali tapi dia tetap marah. Aku takut banget buat berangkat sekolah besok, belum berani cerita ke orang tua karena takut mereka malah kepikiran.',
+        replies: []
+      },
+      'thread-2': {
+        author: 'Langit-Sore-21',
+        time: '· 45 menit lalu',
+        title: 'Tas sekolahku sering disembunyikan saat jam olahraga',
+        category: 'Sekolah & SMA',
+        mood: 'Perasaan: Lelah',
+        status: 'Belum dibalas',
+        body: 'Awalnya aku kira cuma bercanda, tapi udah tiga minggu berturut-turut tas dan bukuku dipindah ke belakang gedung. Kalau aku marah, mereka malah bilang aku nggak asyik dan terlalu serius. Rasanya tiap hari Senin pengin pura-pura sakit aja biar nggak usah masuk.',
+        replies: []
+      },
+      'thread-3': {
+        author: 'Awan-Biru-09',
+        time: '· 3 jam lalu',
+        title: 'Stiker WhatsApp pakai mukaku disebar di grup jurusan',
+        category: 'Cyberbullying',
+        mood: 'Perasaan: Cemas',
+        status: 'Belum dibalas',
+        body: 'Aku udah bilang di grup kalau aku nggak nyaman fotoku dijadiin stiker meme, tapi mereka malah ngatain aku terlalu sensitif. Sekarang tiap notifikasi grup bunyi, jantungku langsung deg-degan.',
+        replies: []
+      },
+      'thread-4': {
+        author: 'Senja-Kampus-17',
+        time: '· 1 hari lalu',
+        title: 'Dipaksa ikut kumpul malam panitia padahal lagi sakit',
+        category: 'Kampus & Ospek',
+        mood: 'Perasaan: Tertekan',
+        status: 'Sudah dibalas',
+        body: 'Senior di divisi terus-terusan nyindir aku "lemah" dan ngancem nggak bakal dilulusin kaderisasi kalau nggak datang jam 11 malam. Aku bingung harus bertahan atau keluar aja dari kepanitiaan.',
+        replies: [
+          {
+            sender: 'Konselor Maya (Admin Resmi)',
+            time: '20 jam lalu',
+            text: 'Terima kasih sudah berani cerita. Kesehatan fisik dan mentalmu jauh lebih penting daripada kegiatan panitia. Kamu bisa mendokumentasikan chat ancaman tersebut dan menghubungi Satgas PPKS atau bagian kemahasiswaan kampus untuk perlindungan.'
+          }
+        ]
+      }
+    };
+
+    let activeThreadId = 'thread-1';
+
+    function selectThread(id, btn) {
+      activeThreadId = id;
+      document.querySelectorAll('.inbox-item').forEach(item => {
+        item.classList.remove('border-2', 'border-light-primary');
+        item.classList.add('border', 'border-light-outline-variant');
+      });
+      btn.classList.remove('border', 'border-light-outline-variant');
+      btn.classList.add('border-2', 'border-light-primary');
+
+      const t = threads[id];
+      document.getElementById('detailAuthor').textContent = t.author;
+      document.getElementById('detailTime').textContent = t.time;
+      document.getElementById('detailTitle').textContent = t.title;
+      document.getElementById('detailCategory').textContent = t.category;
+      document.getElementById('detailMood').textContent = t.mood;
+      document.getElementById('detailBody').textContent = t.body;
+      document.getElementById('detailStatusBadge').textContent = t.status;
+      renderReplies();
+    }
+
+    function renderReplies() {
+      const container = document.getElementById('threadReplies');
+      const t = threads[activeThreadId];
+      container.innerHTML = '';
+      if (t.replies.length === 0) {
+        container.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant italic">Belum ada balasan admin pada curhatan ini. Jadilah yang pertama merespons dengan hangat.</p>';
+        return;
+      }
+      t.replies.forEach(r => {
+        const div = document.createElement('div');
+        div.className = 'rounded-md bg-soft-lavender border border-light-outline-variant p-gutter-md flex flex-col gap-1';
+        div.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-label text-label-sm text-light-primary">${r.sender}</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">${r.time}</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface">${r.text}</p>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function insertTemplate(type) {
+      const input = document.getElementById('adminReplyInput');
+      const templates = {
+        validasi: 'Terima kasih sudah berani bercerita di sini. Perasaan takut dan lelah yang kamu alami sangat wajar, dan perundungan ini bukan salahmu sama sekali.',
+        bukti: 'Untuk langkah awal yang aman, simpan tangkapan layar (screenshot) semua pesan atau ancaman beserta tanggalnya sebagai arsip bukti.',
+        darurat: 'Besok pagi sebelum jam istirahat, usahakan langsung menemui guru BK atau wali kelas bersama teman yang kamu percaya. Jika butuh teman bicara cepat, kamu juga bisa menghubungi layanan konseling SEJIWA di 119 ext. 8.'
+      };
+      input.value = input.value ? input.value + '\n\n' + templates[type] : templates[type];
+      input.focus();
+    }
+
+    function sendAdminReply(e) {
+      e.preventDefault();
+      const input = document.getElementById('adminReplyInput');
+      const text = input.value.trim();
+      if (!text) return;
+      const isOfficial = document.getElementById('officialBadgeCheck').checked;
+      threads[activeThreadId].replies.push({
+        sender: isOfficial ? 'Konselor Maya (Admin Resmi)' : 'Tim RuangAman',
+        time: 'Baru saja',
+        text: text
+      });
+      threads[activeThreadId].status = 'Sudah dibalas';
+      document.getElementById('detailStatusBadge').textContent = 'Sudah dibalas';
+      input.value = '';
+      renderReplies();
+    }
+
+    function toggleHideStory(btn) {
+      const label = btn.querySelector('span:last-child');
+      label.textContent = label.textContent === 'Sembunyikan' ? 'Disembunyikan' : 'Sembunyikan';
+    }
+
+    function filterInboxStatus(status, clickedBtn) {
+      document.querySelectorAll('.status-chip').forEach(c => {
+        c.setAttribute('aria-pressed', 'false');
+        c.classList.remove('bg-light-primary-container', 'text-light-on-primary-container');
+        c.classList.add('border', 'border-light-outline-variant', 'bg-light-surface', 'text-light-on-surface-variant');
+      });
+      clickedBtn.setAttribute('aria-pressed', 'true');
+      clickedBtn.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface', 'text-light-on-surface-variant');
+      clickedBtn.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
+
+      document.querySelectorAll('.inbox-item').forEach(item => {
+        if (status === 'all') {
+          item.hidden = false;
+        } else if (status === 'urgent') {
+          item.hidden = item.getAttribute('data-urgent') !== 'true';
+        } else {
+          item.hidden = item.getAttribute('data-status') !== status;
+        }
+      });
+    }
+
+    function filterInboxSearch(q) {
+      const query = q.trim().toLowerCase();
+      document.querySelectorAll('.inbox-item').forEach(item => {
+        item.hidden = query !== '' && !item.textContent.toLowerCase().includes(query);
+      });
+    }
+  </script>
+
+
+<script src="js/app.js"></script>
+</body></html>

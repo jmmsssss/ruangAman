@@ -1,0 +1,600 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda Utama — RuangAman | Forum Curhat Anonim Anti-Bullying</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'plum-hero': '#260C30',
+        'on-plum-hero': '#FFF7FC',
+        'plum-surface': '#361542',
+        'on-plum-surface': '#F9D8FF',
+        'warm-cream': '#FAF5EB',
+        'on-warm-cream': '#211925',
+        'soft-lavender': '#F3EBF7',
+        'on-soft-lavender': '#211925',
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'warning': '#8C4A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#810081',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E1F9C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#72537B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7D0FF',
+        'light-on-secondary-container': '#41264B',
+        'light-tertiary': '#49424A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFF7FC',
+        'light-on-background': '#211925',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E4D5E7',
+        'light-surface-bright': '#FFF7FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF5EB',
+        'light-surface-container': '#F8E9FB',
+        'light-surface-container-high': '#F3E3F5',
+        'light-surface-container-highest': '#EDDEEF',
+        'light-on-surface': '#211925',
+        'light-on-surface-variant': '#52424F',
+        'light-outline': '#857180',
+        'light-outline-variant': '#D7C0D0',
+        'dark-primary': '#FFABF3',
+        'dark-on-primary': '#5B005B',
+        'dark-primary-container': '#9E1F9C',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#DFBAE8',
+        'dark-on-secondary': '#41264B',
+        'dark-secondary-container': '#5B3E65',
+        'dark-on-secondary-container': '#F9D8FF',
+        'dark-tertiary': '#CEC3CD',
+        'dark-on-tertiary': '#352E36',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#18101C',
+        'dark-on-background': '#EDDEEF',
+        'dark-surface': '#18101C',
+        'dark-surface-dim': '#18101C',
+        'dark-surface-bright': '#3F3643',
+        'dark-surface-container-lowest': '#130B17',
+        'dark-surface-container-low': '#211925',
+        'dark-surface-container': '#251D29',
+        'dark-surface-container-high': '#302734',
+        'dark-surface-container-highest': '#3B323F',
+        'dark-on-surface': '#EDDEEF',
+        'dark-on-surface-variant': '#D7C0D0',
+        'dark-outline': '#9F8B9A',
+        'dark-outline-variant': '#52424F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"STIX Two Text"', 'sans-serif'],
+        'headline': ['"STIX Two Text"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<style>[hidden]{display:none!important}</style>
+</head>
+<body data-page="beranda" class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HERO SECTION (Deep Twilight Plum + Sunset Forest Illustration) -->
+    <section class="relative bg-plum-hero text-on-plum-hero overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="images/latar.png" alt="Langit senja ungu dan siluet hutan pinus yang tenang" class="w-full h-full object-cover opacity-75">
+        <div class="absolute inset-0 bg-plum-hero/55"></div>
+      </div>
+
+      <!-- SHARED TOP NAVIGATION -->
+      <header class="relative z-10 max-w-[1120px] mx-auto px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <a href="index.html" class="flex items-center gap-gutter-sm text-on-plum-hero focus-visible:outline focus-visible:outline-2 focus-visible:outline-on-plum-hero rounded-md">
+          <span class="material-symbols-outlined text-headline-sm text-dark-primary" aria-hidden="true">nights_stay</span>
+          <span class="font-headline text-headline-sm tracking-tight" data-design-text-token="headline-sm">RuangAman</span>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="index.html" class="font-label text-label-lg text-on-plum-hero border-b-2 border-dark-primary pb-1" data-design-text-token="label-lg">Beranda</a>
+          <a href="forum.html" class="font-label text-label-lg text-on-plum-surface hover:text-on-plum-hero transition-colors duration-state-change" data-design-text-token="label-lg">Forum Curhat</a>
+          <a href="tulis.html" class="font-label text-label-lg text-on-plum-surface hover:text-on-plum-hero transition-colors duration-state-change" data-design-text-token="label-lg">Tulis Curhat</a>
+          <a href="#panduan-aman" class="font-label text-label-lg text-on-plum-surface hover:text-on-plum-hero transition-colors duration-state-change" data-design-text-token="label-lg">Panduan Aman</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="#bantuan-darurat" class="hidden sm:inline-flex items-center gap-1.5 font-label text-label-lg text-on-plum-surface hover:text-on-plum-hero transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            <span data-design-text-token="label-lg">Butuh bantuan?</span>
+          </a>
+          <a href="tulis.html" class="inline-flex items-center gap-1.5 rounded-full border border-on-plum-surface/40 bg-plum-surface px-gutter-md py-2 font-label text-label-lg text-on-plum-hero transition-colors duration-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shield_person</span>
+            <span data-design-text-token="label-lg">Mode Anonim</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- HERO HEADLINE & TWO FEATURE CARDS -->
+      <div class="relative z-10 max-w-[1040px] mx-auto px-page-margin pt-gutter-lg pb-section">
+        <div class="text-center max-w-[720px] mx-auto mb-12">
+          <h1 class="font-headline text-display-lg text-on-plum-hero text-balance mb-gutter-md" data-design-text-token="display-lg">
+            Jangan dipendam sendiri.<br>
+            <em class="italic font-semibold">Cerita aja di sini.</em>
+          </h1>
+          <p class="font-body text-body-lg text-on-plum-surface text-pretty max-w-[560px] mx-auto" data-design-text-token="body-lg">
+            Ruang curhat anonim untuk pelajar &amp; mahasiswa yang mengalami perundungan. Gratis, aman, nggak perlu bikin akun.
+          </p>
+        </div>
+
+        <!-- TWO SIDE-BY-SIDE HERO CARDS (Like YourWish Unsent Wish & Curhat) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+
+          <!-- LEFT CARD: Tulis Curhat -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative flex flex-col justify-between gap-gutter-lg rounded-xl bg-light-surface text-light-on-surface p-gutter-xl shadow-lg">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs pr-4">
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Tulis Curhat</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Ceritakan pengalaman bullying di sekolah atau kampus pakai nama samaran. Identitasmu aman.
+                </p>
+              </div>
+              <img src="images/image_1.png" alt="Ilustrasi amplop surat anonim" class="w-20 h-20 rounded-lg object-cover shrink-0 -mt-2">
+            </div>
+
+            <div class="rounded-md bg-warm-cream p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm mb-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">AwanSenja-14</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">· 2 jam lalu</span>
+              </div>
+              <p class="font-headline italic text-body-lg text-light-on-surface" data-design-text-token="body-lg">
+                “Setiap jam istirahat aku memilih makan di perpus karena takut disindir geng kelas sebelah.”
+              </p>
+            </div>
+
+            <a href="tulis.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex w-full items-center justify-center gap-gutter-sm rounded-full bg-light-primary-container px-gutter-lg py-3.5 text-light-on-primary-container font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+              <span data-design-text-token="label-lg">Mulai curhat</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- RIGHT CARD: Forum Dukungan -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative flex flex-col justify-between gap-gutter-lg rounded-xl bg-light-surface text-light-on-surface p-gutter-xl shadow-lg">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs pr-4">
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Forum Dukungan</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Baca cerita teman sebaya yang berjuang melewati perundungan. Kamu bisa kasih peluk atau balas hangat.
+                </p>
+              </div>
+              <img src="images/image_2.png" alt="Ilustrasi gelembung obrolan penuh empati" class="w-20 h-20 rounded-lg object-cover shrink-0 -mt-2">
+            </div>
+
+            <div class="rounded-md bg-soft-lavender p-gutter-md border border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm mb-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Langit-Biru-08</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">· 1 hari lalu</span>
+              </div>
+              <p class="font-headline italic text-body-lg text-light-on-surface" data-design-text-token="body-lg">
+                “Baru masuk kuliah tapi grup angkatan sering nge-crop fotoku buat bahan bercandaan.”
+              </p>
+            </div>
+
+            <a href="forum.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex w-full items-center justify-center gap-gutter-sm rounded-full bg-light-primary-container px-gutter-lg py-3.5 text-light-on-primary-container font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+              <span data-design-text-token="label-lg">Baca forum</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WARM CREAM SECTION: Ruang Cerita Berdasarkan Situasi -->
+    <section class="bg-warm-cream text-on-warm-cream py-section">
+      <div class="max-w-[1120px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="max-w-[540px]">
+            <h2 class="font-headline text-headline-lg text-light-on-surface mb-gutter-sm" data-design-text-token="headline-lg">
+              Situasi yang sering diceritakan
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Apapun bentuk perundungan yang kamu alami di sekolah atau kampus, perasaanmu valid dan kamu nggak sendirian.
+            </p>
+          </div>
+          <a href="forum.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline shrink-0">
+            <span data-design-text-token="label-lg">Lihat semua topik</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <a href="forum.html?k=Sekolah" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-warm-cream px-3 py-1 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">school</span>
+                Sekolah &amp; SMA
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dikucilkan atau disindir di kelas</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Cerita soal tekanan pertemanan, senioritas, hingga rasa takut berangkat ke sekolah setiap pagi.
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">142 cerita aktif</span>
+          </a>
+
+          <a href="forum.html?k=Cyberbullying" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-soft-lavender px-3 py-1 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">devices</span>
+                Cyberbullying
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Komentar jahat &amp; grup chat</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Ketika foto, video, atau namamu disebarkan tanpa izin dan dijadikan bahan olok-olok di media sosial.
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">98 cerita aktif</span>
+          </a>
+
+          <a href="forum.html?k=Kampus" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-warm-cream px-3 py-1 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">apartment</span>
+                Kampus &amp; Ospek
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tekanan senior &amp; organisasi</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Bentakan di luar batas wajar, perpeloncoan, atau intimidasi di lingkungan UKM dan himpunan mahasiswa.
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">64 cerita aktif</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFT LAVENDER SECTION: Cerita yang lagi didengerin -->
+    <section class="bg-soft-lavender text-on-soft-lavender py-section">
+      <div class="max-w-[1120px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="max-w-[540px]">
+            <h2 class="font-headline text-headline-lg text-light-on-surface mb-gutter-sm" data-design-text-token="headline-lg">
+              Cerita yang lagi didengerin
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+              Curhat online anonim dari sesama pelajar dan mahasiswa. Kamu juga bisa ikut balas atau kasih peluk.
+            </p>
+          </div>
+          <a href="forum.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline shrink-0">
+            <span data-design-text-token="label-lg">Baca curhatan lain</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Story 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg">
+            <div>
+              <header class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Biru Laut</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">· 1 jam lalu</span>
+                </div>
+                <span class="rounded-full bg-soft-lavender px-3 py-1 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Sekolah</span>
+              </header>
+              <h3 class="font-title text-title-md text-light-on-surface mb-gutter-xs" data-design-text-token="title-md">Nilai ujianku bagus, malah dibilang sok pintar.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Sekarang tugas kelompok nggak ada yang mau satu tim sama aku. Rasanya capek banget pura-pura nggak dengar pas lewat koridor.
+              </p>
+            </div>
+            <footer class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="toggleHug(this)" data-hugged="false" data-count="31" class="inline-flex items-center gap-1.5 rounded-full bg-soft-lavender px-3.5 py-1.5 font-label text-label-sm text-light-primary transition-colors duration-state-change hover:bg-light-secondary-container">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">favorite</span>
+                <span class="tabular-nums" data-design-text-token="label-sm">31 peluk</span>
+              </button>
+              <a href="forum.html" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface px-3.5 py-1.5 font-label text-label-sm text-light-on-surface-variant transition-colors duration-state-change hover:bg-soft-lavender">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat_bubble_outline</span>
+                <span class="tabular-nums" data-design-text-token="label-sm">9 balasan</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Story 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg">
+            <div>
+              <header class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Daun Kecil</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">· 4 jam lalu</span>
+                </div>
+                <span class="rounded-full bg-soft-lavender px-3 py-1 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Cyberbullying</span>
+              </header>
+              <h3 class="font-title text-title-md text-light-on-surface mb-gutter-xs" data-design-text-token="title-md">Dikatain di kolom komentar akun menfess kampus.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Walaupun nggak nyebut nama lengkap, semua anak jurusan tahu itu aku. Mau lapor tapi takut dibilang baperan.
+              </p>
+            </div>
+            <footer class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="toggleHug(this)" data-hugged="false" data-count="48" class="inline-flex items-center gap-1.5 rounded-full bg-soft-lavender px-3.5 py-1.5 font-label text-label-sm text-light-primary transition-colors duration-state-change hover:bg-light-secondary-container">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">favorite</span>
+                <span class="tabular-nums" data-design-text-token="label-sm">48 peluk</span>
+              </button>
+              <a href="forum.html" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface px-3.5 py-1.5 font-label text-label-sm text-light-on-surface-variant transition-colors duration-state-change hover:bg-soft-lavender">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat_bubble_outline</span>
+                <span class="tabular-nums" data-design-text-token="label-sm">14 balasan</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Story 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg">
+            <div>
+              <header class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Kertas Hujan</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">· 6 jam lalu</span>
+                </div>
+                <span class="rounded-full bg-soft-lavender px-3 py-1 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Kampus</span>
+              </header>
+              <h3 class="font-title text-title-md text-light-on-surface mb-gutter-xs" data-design-text-token="title-md">Akhirnya berani cerita ke dosen wali hari ini.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Buat kalian yang lagi takut bersuara: simpan bukti chat sebagai arsip dan cari satu orang dewasa yang bisa dipercaya.
+              </p>
+            </div>
+            <footer class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="toggleHug(this)" data-hugged="false" data-count="76" class="inline-flex items-center gap-1.5 rounded-full bg-soft-lavender px-3.5 py-1.5 font-label text-label-sm text-light-primary transition-colors duration-state-change hover:bg-light-secondary-container">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">favorite</span>
+                <span class="tabular-nums" data-design-text-token="label-sm">76 peluk</span>
+              </button>
+              <a href="forum.html" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface px-3.5 py-1.5 font-label text-label-sm text-light-on-surface-variant transition-colors duration-state-change hover:bg-soft-lavender">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">chat_bubble_outline</span>
+                <span class="tabular-nums" data-design-text-token="label-sm">19 balasan</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEEP PLUM SECTION: FAQ + Bantuan Darurat (Mirrors YourWish dark FAQ band) -->
+    <section id="bantuan-darurat" class="bg-plum-hero text-on-plum-hero py-section">
+      <div class="max-w-[1120px] mx-auto px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start mb-section">
+          <div class="lg:col-span-5">
+            <h2 class="font-headline text-headline-lg text-on-plum-hero text-balance" data-design-text-token="headline-lg">
+              Kalau aku cerita,<br>siapa yang tahu?
+            </h2>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col divide-y divide-on-plum-surface/20">
+            <details open class="py-gutter-md group">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-lg text-on-plum-hero">
+                <span data-design-text-token="title-lg">Harus pakai nama asli atau akun?</span>
+                <span class="material-symbols-outlined text-title-lg text-on-plum-surface" aria-hidden="true">remove</span>
+              </summary>
+              <p class="mt-gutter-sm font-body text-body-md text-on-plum-surface leading-relaxed" data-design-text-token="body-md">
+                Nggak. Di RuangAman, kamu bisa menulis curhat gratis tanpa akun dan tanpa email. Pakai nama samaran saat bercerita, serta hindari menulis nama lengkap, nama sekolah/kampus, atau detail yang gampang dikenali.
+              </p>
+            </details>
+
+            <details class="py-gutter-md group">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-lg text-on-plum-hero">
+                <span data-design-text-token="title-lg">Apakah pelaku atau pihak sekolah bisa melacakku?</span>
+                <span class="material-symbols-outlined text-title-lg text-on-plum-surface" aria-hidden="true">add</span>
+              </summary>
+              <p class="mt-gutter-sm font-body text-body-md text-on-plum-surface leading-relaxed" data-design-text-token="body-md">
+                Kami tidak menyimpan data pribadi, nomor HP, atau lokasi pengguna. Semua cerita tampil hanya dengan nama samaran yang kamu pilih sendiri.
+              </p>
+            </details>
+
+            <details class="py-gutter-md group">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-title text-title-lg text-on-plum-hero">
+                <span data-design-text-token="title-lg">Bagaimana kalau ada komentar yang menyakitkan?</span>
+                <span class="material-symbols-outlined text-title-lg text-on-plum-surface" aria-hidden="true">add</span>
+              </summary>
+              <p class="mt-gutter-sm font-body text-body-md text-on-plum-surface leading-relaxed" data-design-text-token="body-md">
+                Kamu bisa memilih mode “Hanya terima peluk” saat menulis curhat jika belum siap membaca balasan. Setiap balasan di forum juga dilengkapi tombol lapor cepat untuk menjaga ruang tetap aman.
+              </p>
+            </details>
+          </div>
+        </div>
+
+        <!-- Emergency Help Callout -->
+        <div class="rounded-xl bg-plum-surface border border-on-plum-surface/20 p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-md text-on-plum-hero" data-design-text-token="headline-md">Butuh bantuan sekarang?</h3>
+            <p class="font-body text-body-md text-on-plum-surface" data-design-text-token="body-md">
+              RuangAman adalah forum dukungan sebaya, bukan layanan darurat medis atau hukum.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md font-body text-body-md text-on-plum-hero">
+            <span class="rounded-full bg-plum-hero px-gutter-md py-2 border border-on-plum-surface/30">
+              Konseling SEJIWA: <strong class="underline text-dark-primary">119 ext. 8</strong>
+            </span>
+            <span class="rounded-full bg-plum-hero px-gutter-md py-2 border border-on-plum-surface/30">
+              SAPA KemenPPPA: <strong class="underline text-dark-primary">129</strong>
+            </span>
+            <span class="rounded-full bg-plum-hero px-gutter-md py-2 border border-on-plum-surface/30">
+              Darurat: <strong class="underline text-dark-primary">112</strong>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WARM CREAM SECTION: Panduan & Artikel Anti-Bullying -->
+    <section id="panduan-aman" class="bg-warm-cream text-on-warm-cream py-section">
+      <div class="max-w-[1120px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="max-w-[540px]">
+            <h2 class="font-headline text-headline-lg text-light-on-surface mb-gutter-sm" data-design-text-token="headline-lg">
+              Panduan &amp; bacaan aman
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+              Tulisan singkat tentang menjaga kesehatan mental, mengumpulkan bukti perundungan, dan cara melapor dengan aman.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Panduan Praktis</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+              Cara Menyimpan Bukti Cyberbullying Tanpa Panik
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Langkah mengambil tangkapan layar beserta tanggal dan tautan akun, lalu mengamankannya sebelum memblokir pelaku.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Kesehatan Mental</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+              Kenapa Korban Bullying Sering Menyalahkan Diri Sendiri?
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Memahami respons psikologis saat tertekan di lingkungan sekolah, dan mengapa perundungan tidak pernah menjadi salahmu.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm rounded-xl border border-light-outline-variant bg-light-surface p-gutter-lg">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Dukungan Teman</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+              Kalimat Sederhana yang Membantu Teman Korban Bullying
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Cara mendengarkan tanpa menghakimi atau memaksa cerita, agar temanmu merasa punya tempat bersandar.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-plum-hero text-on-plum-hero border-t border-on-plum-surface/15 py-gutter-xl mt-auto">
+      <div class="max-w-[1120px] mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">nights_stay</span>
+            <span class="font-headline text-title-lg text-on-plum-hero" data-design-text-token="title-lg">RuangAman</span>
+          </div>
+          <a href="#bantuan-darurat" class="inline-flex items-center gap-1.5 font-label text-label-lg text-on-plum-surface hover:text-on-plum-hero">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">favorite</span>
+            <span data-design-text-token="label-lg">Bantuan darurat: 119 ext. 8 / SAPA 129</span>
+          </a>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-sm font-body text-body-md text-on-plum-surface">
+          <a href="index.html" class="hover:text-on-plum-hero">Beranda</a>
+          <a href="forum.html" class="hover:text-on-plum-hero">Forum Curhat</a>
+          <a href="tulis.html" class="hover:text-on-plum-hero">Tulis Curhat Anonim</a>
+          <a href="#panduan-aman" class="hover:text-on-plum-hero">Panduan Anti-Bullying</a>
+          <a href="#bantuan-darurat" class="hover:text-on-plum-hero">Aturan Ruang Aman</a>
+          <a href="#bantuan-darurat" class="hover:text-on-plum-hero">Kebijakan Privasi Anonim</a>
+        </div>
+
+        <p class="font-body text-body-md text-on-plum-surface/75" data-design-text-token="body-md">
+          RuangAman — Forum terbuka tanpa akun untuk pelajar &amp; mahasiswa saling menguatkan.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleHug(btn) {
+      const hugged = btn.getAttribute('data-hugged') === 'true';
+      let count = parseInt(btn.getAttribute('data-count'), 10);
+      if (hugged) {
+        count -= 1;
+        btn.setAttribute('data-hugged', 'false');
+        btn.classList.remove('bg-light-primary-container', 'text-light-on-primary-container');
+        btn.classList.add('bg-soft-lavender', 'text-light-primary');
+      } else {
+        count += 1;
+        btn.setAttribute('data-hugged', 'true');
+        btn.classList.remove('bg-soft-lavender', 'text-light-primary');
+        btn.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
+      }
+      btn.setAttribute('data-count', count);
+      btn.querySelector('span:last-child').textContent = count + ' peluk';
+    }
+  </script>
+
+
+<script src="js/app.js"></script>
+</body></html>
